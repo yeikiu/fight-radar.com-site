@@ -10,9 +10,9 @@ Section pages live behind "#" and need JavaScript to render. The .html and .json
 
 Published on 2026-12-03, before these events. Once an event has taken place, its graded picks move to the track record.
 
-**UFC Fight Night: Adesanya vs. Magomedov (2026-12-05, Riyadh, Riyadh, Saudi Arabia)**
+**UFC Fight Night: Adesanya vs. Kopylov (2026-12-05, Riyadh, Riyadh, Saudi Arabia)**
 
-- Israel Adesanya vs Shara Magomedov (Middleweight, 5 rounds): winner Shara Magomedov; method Decision; duration OVER 2.5 rounds
+- Israel Adesanya vs Roman Kopylov (Middleweight, 5 rounds): winner Roman Kopylov; method KO/TKO; duration UNDER 2.5 rounds
 - Ian Machado Garry vs Yaroslav Amosov (Welterweight, 3 rounds): winner Ian Machado Garry; method KO/TKO; duration OVER 1.5 rounds
 - Luke Riley vs Gabriel Santos (Featherweight, 3 rounds): winner Luke Riley; method KO/TKO; duration OVER 1.5 rounds
 - Levan Chokheli vs Islam Dulatov (Welterweight, 3 rounds): method KO/TKO
