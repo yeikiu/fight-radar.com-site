@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-24T09:46:29.042Z",
+  "generatedAt": "2026-12-30T21:51:03.438Z",
   "provenance": {
-    "fightersCsvSha256": "7c9fab79abaaac3b074985275f81bb686c65804e3bc6b9295f043ff8095b20b1",
-    "upcomingEventsSha256": "07ae30ba9601d681b6e4f0405df8468dff46430f44d803856dd93506f74a2402",
-    "appVersion": "2.0.26"
+    "fightersCsvSha256": "494d83edcad9cb77c8f8d06d6e6aa6fe738941f076971edc9cd3836c52400422",
+    "upcomingEventsSha256": "b4077a0e1d7ae4be7f11d23a0b74b7638fde12b8a1b1b37ee3ab35930d21e58f",
+    "appVersion": "2.0.27"
   },
   "summary": {
-    "totalEvents": 6,
-    "totalFights": 65,
-    "predictedFights": 48,
+    "totalEvents": 7,
+    "totalFights": 67,
+    "predictedFights": 50,
     "noDataFights": 17
   },
   "events": [
@@ -885,18 +885,18 @@
     },
     {
       "dateKey": "23-01-2027",
-      "eventName": "UFC Fight Night: Bonfim vs. Brady",
+      "eventName": "UFC Fight Night: Brady vs. Bonfim",
       "location": "Las Vegas, Nevada, USA",
       "startTime": "2027-01-23T22:00Z",
       "fights": [
         {
           "fightId": "528c5745ce2bdb93",
-          "fighter1": "Gabriel Bonfim (Marretinha)",
-          "fighter2": "Sean Brady",
-          "fighter1Url": "http://ufcstats.com/fighter-details/01641ba5df0c69b0",
-          "fighter2Url": "http://ufcstats.com/fighter-details/45f7cb591c3ab00b",
-          "fighter1Image": "img/gabriel_bonfim.png",
-          "fighter2Image": "img/sean_brady.png",
+          "fighter1": "Sean Brady",
+          "fighter2": "Gabriel Bonfim (Marretinha)",
+          "fighter1Url": "http://ufcstats.com/fighter-details/45f7cb591c3ab00b",
+          "fighter2Url": "http://ufcstats.com/fighter-details/01641ba5df0c69b0",
+          "fighter1Image": "img/sean_brady.png",
+          "fighter2Image": "img/gabriel_bonfim.png",
           "weightClass": "Welterweight",
           "scheduledRounds": 5,
           "prediction": {
@@ -907,37 +907,10 @@
               "calibratedConfidence": 56.9,
               "reasoningKey": "radar_model.reasoning.winner",
               "metadata": {
-                "p1": 0.57
+                "p1": 0.43
               }
             },
-            "methods": [
-              {
-                "pick": "Submission",
-                "predictionKey": "combat_analysis.finish_methods.submission",
-                "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 44,
-                "calibratedConfidence": 43.9,
-                "reasoningKey": "radar_model.reasoning.method",
-                "metadata": {
-                  "method": "Submission",
-                  "pFinish": 0.68,
-                  "pKo": 0.35
-                }
-              },
-              {
-                "pick": "Decision",
-                "predictionKey": "combat_analysis.finish_methods.decision",
-                "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 32.5,
-                "calibratedConfidence": 32.3,
-                "reasoningKey": "radar_model.reasoning.method",
-                "metadata": {
-                  "method": "Decision",
-                  "pFinish": 0.68,
-                  "pKo": 0.35
-                }
-              }
-            ],
+            "methods": [],
             "durations": [
               {
                 "pick": "OVER 2.5 rounds",
@@ -956,7 +929,7 @@
           },
           "radar": {
             "winnerUrl": "http://ufcstats.com/fighter-details/01641ba5df0c69b0",
-            "method": "submission",
+            "method": null,
             "duration": {
               "side": "over"
             }
@@ -1427,6 +1400,54 @@
           "contradictions": [],
           "noData": true,
           "noDataReason": "missing_fighter"
+        },
+        {
+          "fightId": "ea2fcb30cd9d0edd",
+          "fighter1": "Curtis Blaydes (Razor)",
+          "fighter2": "Tyrell Fortune",
+          "fighter1Url": "http://ufcstats.com/fighter-details/fa6796c55d6c5440",
+          "fighter2Url": "http://ufcstats.com/fighter-details/bc7f4b2d4c2724a2",
+          "fighter1Image": "img/curtis_blaydes.png",
+          "fighter2Image": "img/tyrell_fortune.png",
+          "weightClass": "Heavyweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Curtis Blaydes",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 57.6,
+              "calibratedConfidence": 67.1,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.58
+              }
+            },
+            "methods": [],
+            "durations": [
+              {
+                "pick": "OVER 1.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
+                "titleKey": "betting_markets.total_rounds",
+                "rawConfidence": 61.4,
+                "calibratedConfidence": 61.4,
+                "reasoningKey": "radar_model.reasoning.duration",
+                "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
+                "metadata": {
+                  "line": 1.5,
+                  "pOver": 0.61
+                }
+              }
+            ]
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/fa6796c55d6c5440",
+            "method": null,
+            "duration": {
+              "side": "over"
+            }
+          },
+          "contradictions": [],
+          "noData": false
         }
       ]
     },
@@ -3598,6 +3619,88 @@
           "radar": {
             "winnerUrl": "http://ufcstats.com/fighter-details/fb3e61720be4690c",
             "method": null,
+            "duration": {
+              "side": "over"
+            }
+          },
+          "contradictions": [],
+          "noData": false
+        }
+      ]
+    },
+    {
+      "dateKey": "27-02-2027",
+      "eventName": "UFC Fight Night: Fiziev vs. Ribovics",
+      "location": "Las Vegas, Nevada, USA",
+      "fights": [
+        {
+          "fightId": "22ea53060b7fd136",
+          "fighter1": "Rafael Fiziev (Ataman)",
+          "fighter2": "Esteban Ribovics (El Gringo)",
+          "fighter1Url": "http://ufcstats.com/fighter-details/c814b4c899793af6",
+          "fighter2Url": "http://ufcstats.com/fighter-details/323d4ca260dfa0ba",
+          "fighter1Image": "img/rafael_fiziev.png",
+          "fighter2Image": "img/esteban_ribovics.png",
+          "weightClass": "Lightweight",
+          "scheduledRounds": 5,
+          "prediction": {
+            "moneyline": {
+              "pick": "Esteban Ribovics",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 50,
+              "calibratedConfidence": 50,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.5
+              }
+            },
+            "methods": [
+              {
+                "pick": "KO/TKO",
+                "predictionKey": "combat_analysis.finish_methods.ko_tko",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 57.9,
+                "calibratedConfidence": 65.7,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "KO/TKO",
+                  "pFinish": 0.66,
+                  "pKo": 0.87
+                }
+              },
+              {
+                "pick": "Decision",
+                "predictionKey": "combat_analysis.finish_methods.decision",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 33.6,
+                "calibratedConfidence": 33.3,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Decision",
+                  "pFinish": 0.66,
+                  "pKo": 0.87
+                }
+              }
+            ],
+            "durations": [
+              {
+                "pick": "OVER 2.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_2_5_rounds",
+                "titleKey": "betting_markets.total_rounds",
+                "rawConfidence": 61.1,
+                "calibratedConfidence": 61.1,
+                "reasoningKey": "radar_model.reasoning.duration",
+                "explanationKey": "combat_analysis.bet_explanations.over_2_5_rounds",
+                "metadata": {
+                  "line": 2.5,
+                  "pOver": 0.61
+                }
+              }
+            ]
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/323d4ca260dfa0ba",
+            "method": "ko",
             "duration": {
               "side": "over"
             }

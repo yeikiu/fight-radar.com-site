@@ -8,7 +8,7 @@ Section pages live behind "#" and need JavaScript to render. The .html and .json
 
 **The Radar's pre-fight picks**
 
-Published on 2026-12-24, before these events. Once an event has taken place, its graded picks move to the track record.
+Published on 2026-12-30, before these events. Once an event has taken place, its graded picks move to the track record.
 
 **UFC Fight Night: Rodriguez vs. Garcia (2027-01-16, Dallas, Texas, USA)**
 
@@ -26,9 +26,9 @@ Published on 2026-12-24, before these events. Once an event has taken place, its
 - Steven Asplund vs Gokhan Saricam (Heavyweight, 3 rounds): winner Steven Asplund; method KO/TKO; duration OVER 1.5 rounds
 - Sam Hughes vs Karolina Kowalkiewicz (Women's Strawweight, 3 rounds): winner Sam Hughes; method Decision; duration OVER 1.5 rounds
 
-**UFC Fight Night: Bonfim vs. Brady (2027-01-23, Las Vegas, Nevada, USA)**
+**UFC Fight Night: Brady vs. Bonfim (2027-01-23, Las Vegas, Nevada, USA)**
 
-- Gabriel Bonfim vs Sean Brady (Welterweight, 5 rounds): winner Gabriel Bonfim; method Submission; duration OVER 2.5 rounds
+- Sean Brady vs Gabriel Bonfim (Welterweight, 5 rounds): winner Gabriel Bonfim; duration OVER 2.5 rounds
 - Pat Sabatini vs Vinicius Oliveira (Featherweight, 3 rounds): winner Vinicius Oliveira; method Submission; duration OVER 1.5 rounds
 - Neil Magny vs Daniil Donchenko (Welterweight, 3 rounds): winner Daniil Donchenko; method KO/TKO; duration OVER 1.5 rounds
 - Azamat Bekoev vs Eric McConico (Middleweight, 3 rounds): winner Azamat Bekoev; method KO/TKO
@@ -40,6 +40,7 @@ Published on 2026-12-24, before these events. Once an event has taken place, its
 - Ty Miller vs Christopher Alvidrez (Welterweight, 3 rounds): no pick
 - Smilla Sundell vs Melissa Mullins (Women's Bantamweight, 3 rounds): no pick
 - Damian Piwowarczyk vs Felipe Franco (Light Heavyweight, 3 rounds): no pick
+- Curtis Blaydes vs Tyrell Fortune (Heavyweight, 3 rounds): winner Curtis Blaydes; duration OVER 1.5 rounds
 
 **UFC 336: Van vs. Kape (2027-01-30, Toronto, Ontario, Canada)**
 
@@ -93,9 +94,13 @@ Published on 2026-12-24, before these events. Once an event has taken place, its
 - Billy Quarantillo vs Adam Livingston (Lightweight, 3 rounds): no pick
 - Mike Davis vs Richie Miranda (Lightweight, 3 rounds): winner Mike Davis; duration OVER 1.5 rounds
 
+**UFC Fight Night: Fiziev vs. Ribovics (2027-02-27, Las Vegas, Nevada, USA)**
+
+- Rafael Fiziev vs Esteban Ribovics (Lightweight, 5 rounds): winner Esteban Ribovics; method KO/TKO; duration OVER 2.5 rounds
+
 **Track record**
 
-The Radar's pre-fight picks, graded on 21 UFC events from 2026-07-18 to 2026-12-12: 270 fights, 116 of them without a pick. Updated 2026-12-24.
+The Radar's pre-fight picks, graded on 21 UFC events from 2026-07-18 to 2026-12-12: 270 fights, 116 of them without a pick. Updated 2026-12-30.
 
 - Winner: 81 of 134 correct (60%)
 - Method: 72 of 147 correct (49%)

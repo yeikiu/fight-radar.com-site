@@ -192,19 +192,19 @@
   },
   "23-01-2027": {
     "date": "23-01-2027",
-    "name": "UFC Fight Night: Bonfim vs. Brady",
+    "name": "UFC Fight Night: Brady vs. Bonfim",
     "location": "Las Vegas, Nevada, USA",
     "fights": [
       {
         "fighter1": {
-          "name": "Gabriel Bonfim (Marretinha)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/01641ba5df0c69b0",
-          "division_ranking": "5"
-        },
-        "fighter2": {
           "name": "Sean Brady",
           "ufcstats_url": "http://ufcstats.com/fighter-details/45f7cb591c3ab00b",
           "division_ranking": "6"
+        },
+        "fighter2": {
+          "name": "Gabriel Bonfim (Marretinha)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/01641ba5df0c69b0",
+          "division_ranking": "5"
         },
         "weightClass": "Welterweight",
         "scheduledRounds": 5
@@ -361,6 +361,20 @@
           "division_ranking": ""
         },
         "weightClass": "Light Heavyweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Curtis Blaydes (Razor)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/fa6796c55d6c5440",
+          "division_ranking": "6"
+        },
+        "fighter2": {
+          "name": "Tyrell Fortune",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/bc7f4b2d4c2724a2",
+          "division_ranking": "14"
+        },
+        "weightClass": "Heavyweight",
         "scheduledRounds": 3
       }
     ],
@@ -962,5 +976,26 @@
     ],
     "ufcEventId": 1356,
     "startTime": "2027-02-20T21:00Z"
+  },
+  "27-02-2027": {
+    "date": "27-02-2027",
+    "name": "UFC Fight Night: Fiziev vs. Ribovics",
+    "location": "Las Vegas, Nevada, USA",
+    "fights": [
+      {
+        "fighter1": {
+          "name": "Rafael Fiziev (Ataman)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/c814b4c899793af6",
+          "division_ranking": "13"
+        },
+        "fighter2": {
+          "name": "Esteban Ribovics (El Gringo)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/323d4ca260dfa0ba",
+          "division_ranking": ""
+        },
+        "weightClass": "Lightweight",
+        "scheduledRounds": 5
+      }
+    ]
   }
 }
